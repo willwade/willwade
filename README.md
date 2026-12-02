@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#16](https://github.com/AACTools/voicegarden-lexicons/issues/16) in [AACTools/voicegarden-lexicons](https://github.com/AACTools/voicegarden-lexicons)
-2. ❗ Opened issue [#14](https://github.com/AACTools/voicegarden-lexicons/issues/14) in [AACTools/voicegarden-lexicons](https://github.com/AACTools/voicegarden-lexicons)
-3. ❗ Opened issue [#12](https://github.com/AACTools/sherpa-onnx-tts-models/issues/12) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
-4. ❗ Opened issue [#161](https://github.com/AACTools/rust-tts-wrapper/issues/161) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-5. 🚀 Published release [v0.7.0](https://github.com/AACTools/voicegarden-lexicons/releases/tag/v0.7.0) in [AACTools/voicegarden-lexicons](https://github.com/AACTools/voicegarden-lexicons)
+1. 💪 Opened PR [#162](https://github.com/AACTools/rust-tts-wrapper/pull/162) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+2. ❗ Opened issue [#16](https://github.com/AACTools/voicegarden-lexicons/issues/16) in [AACTools/voicegarden-lexicons](https://github.com/AACTools/voicegarden-lexicons)
+3. ❗ Opened issue [#14](https://github.com/AACTools/voicegarden-lexicons/issues/14) in [AACTools/voicegarden-lexicons](https://github.com/AACTools/voicegarden-lexicons)
+4. ❗ Opened issue [#12](https://github.com/AACTools/sherpa-onnx-tts-models/issues/12) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
+5. ❗ Opened issue [#161](https://github.com/AACTools/rust-tts-wrapper/issues/161) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
 <!--END_SECTION:activity-->
