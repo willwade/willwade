@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v1.18.0](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.18.0) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-2. 🔒 Closed issue [#161](https://github.com/AACTools/rust-tts-wrapper/issues/161) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-3. 🎉 Merged PR [#164](https://github.com/AACTools/rust-tts-wrapper/pull/164) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-4. 💪 Opened PR [#164](https://github.com/AACTools/rust-tts-wrapper/pull/164) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-5. 🔒 Closed issue [#109](https://github.com/AACTools/rust-tts-wrapper/issues/109) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+1. 🗣 Commented on [#15](https://github.com/AACTools/voicegarden-lexicons/issues/15#issuecomment-7370913895) in [AACTools/voicegarden-lexicons](https://github.com/AACTools/voicegarden-lexicons)
+2. 🗣 Commented on [#16](https://github.com/AACTools/voicegarden-lexicons/issues/16#issuecomment-7370913753) in [AACTools/voicegarden-lexicons](https://github.com/AACTools/voicegarden-lexicons)
+3. 🗣 Commented on [#14](https://github.com/AACTools/voicegarden-lexicons/issues/14#issuecomment-7370913782) in [AACTools/voicegarden-lexicons](https://github.com/AACTools/voicegarden-lexicons)
+4. 🗣 Commented on [#13](https://github.com/AACTools/voicegarden-lexicons/issues/13#issuecomment-7370913764) in [AACTools/voicegarden-lexicons](https://github.com/AACTools/voicegarden-lexicons)
+5. 🚀 Published release [v1.18.0](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.18.0) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
 <!--END_SECTION:activity-->
