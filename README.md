@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#11](https://github.com/AACTools/VoiceGarden-SPD/pull/11) in [AACTools/VoiceGarden-SPD](https://github.com/AACTools/VoiceGarden-SPD)
-2. ❗ Opened issue [#165](https://github.com/AACTools/rust-tts-wrapper/issues/165) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-3. 🔒 Closed issue [#12](https://github.com/AACTools/sherpa-onnx-tts-models/issues/12) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
-4. 🎉 Merged PR [#14](https://github.com/AACTools/sherpa-onnx-tts-models/pull/14) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
-5. 💪 Opened PR [#14](https://github.com/AACTools/sherpa-onnx-tts-models/pull/14) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
+1. 🎉 Merged PR [#11](https://github.com/AACTools/VoiceGarden-SPD/pull/11) in [AACTools/VoiceGarden-SPD](https://github.com/AACTools/VoiceGarden-SPD)
+2. 💪 Opened PR [#11](https://github.com/AACTools/VoiceGarden-SPD/pull/11) in [AACTools/VoiceGarden-SPD](https://github.com/AACTools/VoiceGarden-SPD)
+3. ❗ Opened issue [#165](https://github.com/AACTools/rust-tts-wrapper/issues/165) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+4. 🔒 Closed issue [#12](https://github.com/AACTools/sherpa-onnx-tts-models/issues/12) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
+5. 🎉 Merged PR [#14](https://github.com/AACTools/sherpa-onnx-tts-models/pull/14) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
 <!--END_SECTION:activity-->
