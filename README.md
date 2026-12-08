@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#14](https://github.com/AACTools/VoiceGarden-SPD/pull/14) in [AACTools/VoiceGarden-SPD](https://github.com/AACTools/VoiceGarden-SPD)
-2. 💪 Opened PR [#14](https://github.com/AACTools/VoiceGarden-SPD/pull/14) in [AACTools/VoiceGarden-SPD](https://github.com/AACTools/VoiceGarden-SPD)
-3. 🗣 Commented on [#135](https://github.com/dasher-project/Dasher-GTK/issues/135#issuecomment-7525446703) in [dasher-project/Dasher-GTK](https://github.com/dasher-project/Dasher-GTK)
-4. 🎉 Merged PR [#13](https://github.com/AACTools/VoiceGarden-SPD/pull/13) in [AACTools/VoiceGarden-SPD](https://github.com/AACTools/VoiceGarden-SPD)
-5. 💪 Opened PR [#13](https://github.com/AACTools/VoiceGarden-SPD/pull/13) in [AACTools/VoiceGarden-SPD](https://github.com/AACTools/VoiceGarden-SPD)
+1. 🎉 Merged PR [#15](https://github.com/AACTools/VoiceGarden-SPD/pull/15) in [AACTools/VoiceGarden-SPD](https://github.com/AACTools/VoiceGarden-SPD)
+2. 💪 Opened PR [#15](https://github.com/AACTools/VoiceGarden-SPD/pull/15) in [AACTools/VoiceGarden-SPD](https://github.com/AACTools/VoiceGarden-SPD)
+3. 🎉 Merged PR [#14](https://github.com/AACTools/VoiceGarden-SPD/pull/14) in [AACTools/VoiceGarden-SPD](https://github.com/AACTools/VoiceGarden-SPD)
+4. 💪 Opened PR [#14](https://github.com/AACTools/VoiceGarden-SPD/pull/14) in [AACTools/VoiceGarden-SPD](https://github.com/AACTools/VoiceGarden-SPD)
+5. 🗣 Commented on [#135](https://github.com/dasher-project/Dasher-GTK/issues/135#issuecomment-7525446703) in [dasher-project/Dasher-GTK](https://github.com/dasher-project/Dasher-GTK)
 <!--END_SECTION:activity-->
