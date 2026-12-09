@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#22](https://github.com/AACTools/VoiceGarden-SAPI/pull/22) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
-2. 🎉 Merged PR [#143](https://github.com/dasher-project/Dasher-GTK/pull/143) in [dasher-project/Dasher-GTK](https://github.com/dasher-project/Dasher-GTK)
-3. 💪 Opened PR [#143](https://github.com/dasher-project/Dasher-GTK/pull/143) in [dasher-project/Dasher-GTK](https://github.com/dasher-project/Dasher-GTK)
-4. 🎉 Merged PR [#16](https://github.com/AACTools/sherpa-onnx-tts-models/pull/16) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
-5. 💪 Opened PR [#16](https://github.com/AACTools/sherpa-onnx-tts-models/pull/16) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
+1. 🔒 Closed issue [#15](https://github.com/AACTools/VoiceGarden-SAPI/issues/15) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
+2. 🎉 Merged PR [#16](https://github.com/AACTools/VoiceGarden-SAPI/pull/16) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
+3. 🎉 Merged PR [#22](https://github.com/AACTools/VoiceGarden-SAPI/pull/22) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
+4. 💪 Opened PR [#22](https://github.com/AACTools/VoiceGarden-SAPI/pull/22) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
+5. 🎉 Merged PR [#143](https://github.com/dasher-project/Dasher-GTK/pull/143) in [dasher-project/Dasher-GTK](https://github.com/dasher-project/Dasher-GTK)
 <!--END_SECTION:activity-->
