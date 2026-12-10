@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v1.18.2](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.18.2) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-2. 🎉 Merged PR [#26](https://github.com/AACTools/VoiceGarden-SAPI/pull/26) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
-3. 🎉 Merged PR [#25](https://github.com/AACTools/VoiceGarden-SAPI/pull/25) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
-4. 🎉 Merged PR [#168](https://github.com/AACTools/rust-tts-wrapper/pull/168) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-5. 💪 Opened PR [#168](https://github.com/AACTools/rust-tts-wrapper/pull/168) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+1. 💪 Opened PR [#27](https://github.com/AACTools/VoiceGarden-SAPI/pull/27) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
+2. 🚀 Published release [v1.18.2](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.18.2) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+3. 🎉 Merged PR [#26](https://github.com/AACTools/VoiceGarden-SAPI/pull/26) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
+4. 🎉 Merged PR [#25](https://github.com/AACTools/VoiceGarden-SAPI/pull/25) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
+5. 🎉 Merged PR [#168](https://github.com/AACTools/rust-tts-wrapper/pull/168) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
 <!--END_SECTION:activity-->
