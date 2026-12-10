@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#168](https://github.com/AACTools/rust-tts-wrapper/pull/168) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-2. 💪 Opened PR [#168](https://github.com/AACTools/rust-tts-wrapper/pull/168) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-3. 🗣 Commented on [#1088](https://github.com/k2-fsa/sherpa-onnx/issues/1088#issuecomment-7580628964) in [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)
-4. 🚀 Published release [v1.18.1](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.18.1) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-5. 🎉 Merged PR [#167](https://github.com/AACTools/rust-tts-wrapper/pull/167) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+1. 🎉 Merged PR [#26](https://github.com/AACTools/VoiceGarden-SAPI/pull/26) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
+2. 🎉 Merged PR [#25](https://github.com/AACTools/VoiceGarden-SAPI/pull/25) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
+3. 🎉 Merged PR [#168](https://github.com/AACTools/rust-tts-wrapper/pull/168) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+4. 💪 Opened PR [#168](https://github.com/AACTools/rust-tts-wrapper/pull/168) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+5. 🗣 Commented on [#1088](https://github.com/k2-fsa/sherpa-onnx/issues/1088#issuecomment-7580628964) in [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)
 <!--END_SECTION:activity-->
