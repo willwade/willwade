@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#28](https://github.com/AACTools/VoiceGarden-SAPI/pull/28) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
-2. 💪 Opened PR [#28](https://github.com/AACTools/VoiceGarden-SAPI/pull/28) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
-3. 🎉 Merged PR [#27](https://github.com/AACTools/VoiceGarden-SAPI/pull/27) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
-4. 💪 Opened PR [#27](https://github.com/AACTools/VoiceGarden-SAPI/pull/27) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
-5. 🚀 Published release [v1.18.2](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.18.2) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+1. 🎉 Merged PR [#16](https://github.com/AACTools/VoiceGarden-SPD/pull/16) in [AACTools/VoiceGarden-SPD](https://github.com/AACTools/VoiceGarden-SPD)
+2. 💪 Opened PR [#16](https://github.com/AACTools/VoiceGarden-SPD/pull/16) in [AACTools/VoiceGarden-SPD](https://github.com/AACTools/VoiceGarden-SPD)
+3. 🎉 Merged PR [#28](https://github.com/AACTools/VoiceGarden-SAPI/pull/28) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
+4. 💪 Opened PR [#28](https://github.com/AACTools/VoiceGarden-SAPI/pull/28) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
+5. 🎉 Merged PR [#27](https://github.com/AACTools/VoiceGarden-SAPI/pull/27) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
 <!--END_SECTION:activity-->
