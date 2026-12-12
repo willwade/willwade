@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#174](https://github.com/AACTools/rust-tts-wrapper/pull/174) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-2. 🎉 Merged PR [#173](https://github.com/AACTools/rust-tts-wrapper/pull/173) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-3. 💪 Opened PR [#173](https://github.com/AACTools/rust-tts-wrapper/pull/173) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-4. ❗ Opened issue [#172](https://github.com/AACTools/rust-tts-wrapper/issues/172) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-5. ❗ Opened issue [#171](https://github.com/AACTools/rust-tts-wrapper/issues/171) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+1. 💪 Opened PR [#53](https://github.com/eugenehp/espeak-ng-rs/pull/53) in [eugenehp/espeak-ng-rs](https://github.com/eugenehp/espeak-ng-rs)
+2. 💪 Opened PR [#174](https://github.com/AACTools/rust-tts-wrapper/pull/174) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+3. 🎉 Merged PR [#173](https://github.com/AACTools/rust-tts-wrapper/pull/173) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+4. 💪 Opened PR [#173](https://github.com/AACTools/rust-tts-wrapper/pull/173) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+5. ❗ Opened issue [#172](https://github.com/AACTools/rust-tts-wrapper/issues/172) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
 <!--END_SECTION:activity-->
