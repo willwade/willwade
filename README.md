@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#17](https://github.com/openassistive/VoiceGarden-SPD/pull/17) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
-2. 💪 Opened PR [#1165](https://github.com/brailcom/speechd/pull/1165) in [brailcom/speechd](https://github.com/brailcom/speechd)
-3. 💪 Opened PR [#17](https://github.com/openassistive/VoiceGarden-SPD/pull/17) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
-4. 🎉 Merged PR [#189](https://github.com/AACTools/rust-tts-wrapper/pull/189) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-5. 💪 Opened PR [#189](https://github.com/AACTools/rust-tts-wrapper/pull/189) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+1. 🚀 Published release [v1.21.0](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.21.0) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+2. 🎉 Merged PR [#17](https://github.com/openassistive/VoiceGarden-SPD/pull/17) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
+3. 💪 Opened PR [#1165](https://github.com/brailcom/speechd/pull/1165) in [brailcom/speechd](https://github.com/brailcom/speechd)
+4. 💪 Opened PR [#17](https://github.com/openassistive/VoiceGarden-SPD/pull/17) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
+5. 🎉 Merged PR [#189](https://github.com/AACTools/rust-tts-wrapper/pull/189) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
 <!--END_SECTION:activity-->
