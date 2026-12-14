@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#194](https://github.com/AACTools/rust-tts-wrapper/issues/194) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-2. 🚀 Published release [v1.21.2](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.21.2) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-3. 🗣 Commented on [#1165](https://github.com/brailcom/speechd/pull/1165#issuecomment-7679969170) in [brailcom/speechd](https://github.com/brailcom/speechd)
-4. 🔒 Closed issue [#192](https://github.com/AACTools/rust-tts-wrapper/issues/192) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-5. 🎉 Merged PR [#193](https://github.com/AACTools/rust-tts-wrapper/pull/193) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+1. 🎉 Merged PR [#195](https://github.com/AACTools/rust-tts-wrapper/pull/195) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+2. 🔒 Closed issue [#194](https://github.com/AACTools/rust-tts-wrapper/issues/194) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+3. 💪 Opened PR [#195](https://github.com/AACTools/rust-tts-wrapper/pull/195) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+4. ❗ Opened issue [#194](https://github.com/AACTools/rust-tts-wrapper/issues/194) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+5. 🚀 Published release [v1.21.2](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.21.2) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
 <!--END_SECTION:activity-->
