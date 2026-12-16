@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#63](https://github.com/dasher-project/governance/pull/63#issuecomment-7778822145) in [dasher-project/governance](https://github.com/dasher-project/governance)
-2. 🗣 Commented on [#1165](https://github.com/brailcom/speechd/pull/1165#issuecomment-7730196694) in [brailcom/speechd](https://github.com/brailcom/speechd)
-3. 🚀 Published release [v1.21.3](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.21.3) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-4. 🗣 Commented on [#1165](https://github.com/brailcom/speechd/pull/1165#issuecomment-7701152336) in [brailcom/speechd](https://github.com/brailcom/speechd)
-5. 🎉 Merged PR [#196](https://github.com/AACTools/rust-tts-wrapper/pull/196) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+1. 🗣 Commented on [#45](https://github.com/dasher-project/governance/pull/45#issuecomment-7778822682) in [dasher-project/governance](https://github.com/dasher-project/governance)
+2. 🗣 Commented on [#63](https://github.com/dasher-project/governance/pull/63#issuecomment-7778822145) in [dasher-project/governance](https://github.com/dasher-project/governance)
+3. 🗣 Commented on [#1165](https://github.com/brailcom/speechd/pull/1165#issuecomment-7730196694) in [brailcom/speechd](https://github.com/brailcom/speechd)
+4. 🚀 Published release [v1.21.3](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.21.3) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+5. 🗣 Commented on [#1165](https://github.com/brailcom/speechd/pull/1165#issuecomment-7701152336) in [brailcom/speechd](https://github.com/brailcom/speechd)
 <!--END_SECTION:activity-->
