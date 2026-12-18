@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#201](https://github.com/AACTools/rust-tts-wrapper/issues/201) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-2. 🗣 Commented on [#199](https://github.com/AACTools/rust-tts-wrapper/issues/199#issuecomment-7819909808) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-3. ❗ Opened issue [#200](https://github.com/AACTools/rust-tts-wrapper/issues/200) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-4. ❗ Opened issue [#199](https://github.com/AACTools/rust-tts-wrapper/issues/199) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-5. ❗ Opened issue [#198](https://github.com/AACTools/rust-tts-wrapper/issues/198) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+1. 💪 Opened PR [#31](https://github.com/AACTools/VoiceGarden-SAPI/pull/31) in [AACTools/VoiceGarden-SAPI](https://github.com/AACTools/VoiceGarden-SAPI)
+2. ❗ Opened issue [#201](https://github.com/AACTools/rust-tts-wrapper/issues/201) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+3. 🗣 Commented on [#199](https://github.com/AACTools/rust-tts-wrapper/issues/199#issuecomment-7819909808) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+4. ❗ Opened issue [#200](https://github.com/AACTools/rust-tts-wrapper/issues/200) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+5. ❗ Opened issue [#199](https://github.com/AACTools/rust-tts-wrapper/issues/199) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
 <!--END_SECTION:activity-->
