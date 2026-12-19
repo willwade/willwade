@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#18](https://github.com/openassistive/VoiceGarden-SPD/pull/18) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
-2. 💪 Opened PR [#18](https://github.com/openassistive/VoiceGarden-SPD/pull/18) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
-3. 🗣 Commented on [#78](https://github.com/AACTools/rust-tts-wrapper/issues/78#issuecomment-7857383549) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-4. 🔒 Closed issue [#78](https://github.com/AACTools/rust-tts-wrapper/issues/78) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-5. 🗣 Commented on [#102](https://github.com/AACTools/rust-tts-wrapper/issues/102#issuecomment-7857382926) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+1. ❗ Opened issue [#213](https://github.com/AACTools/rust-tts-wrapper/issues/213) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+2. 🎉 Merged PR [#18](https://github.com/openassistive/VoiceGarden-SPD/pull/18) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
+3. 💪 Opened PR [#18](https://github.com/openassistive/VoiceGarden-SPD/pull/18) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
+4. 🗣 Commented on [#78](https://github.com/AACTools/rust-tts-wrapper/issues/78#issuecomment-7857383549) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+5. 🔒 Closed issue [#78](https://github.com/AACTools/rust-tts-wrapper/issues/78) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
 <!--END_SECTION:activity-->
