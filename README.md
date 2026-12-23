@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#53](https://github.com/eugenehp/espeak-ng-rs/pull/53) in [eugenehp/espeak-ng-rs](https://github.com/eugenehp/espeak-ng-rs)
-2. 🎉 Merged PR [#19](https://github.com/openassistive/VoiceGarden-SPD/pull/19) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
-3. 💪 Opened PR [#19](https://github.com/openassistive/VoiceGarden-SPD/pull/19) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
-4. 🚀 Published release [v1.21.8](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.21.8) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-5. 🔒 Closed issue [#213](https://github.com/AACTools/rust-tts-wrapper/issues/213) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+1. 💪 Opened PR [#34](https://github.com/openassistive/VoiceGarden-SAPI/pull/34) in [openassistive/VoiceGarden-SAPI](https://github.com/openassistive/VoiceGarden-SAPI)
+2. ❗ Opened issue [#215](https://github.com/AACTools/rust-tts-wrapper/issues/215) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+3. 🎉 Merged PR [#53](https://github.com/eugenehp/espeak-ng-rs/pull/53) in [eugenehp/espeak-ng-rs](https://github.com/eugenehp/espeak-ng-rs)
+4. 🎉 Merged PR [#19](https://github.com/openassistive/VoiceGarden-SPD/pull/19) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
+5. 💪 Opened PR [#19](https://github.com/openassistive/VoiceGarden-SPD/pull/19) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
 <!--END_SECTION:activity-->
