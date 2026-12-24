@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#20](https://github.com/openassistive/VoiceGarden-SPD/pull/20) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
-2. 🚀 Published release [v1.21.9](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.21.9) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-3. 🎉 Merged PR [#19](https://github.com/AACTools/sherpa-onnx-tts-models/pull/19) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
-4. 💪 Opened PR [#19](https://github.com/AACTools/sherpa-onnx-tts-models/pull/19) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
-5. 🗣 Commented on [#215](https://github.com/AACTools/rust-tts-wrapper/issues/215#issuecomment-8015498577) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+1. ❗ Opened issue [#18](https://github.com/AACTools/voicegarden-lexicons/issues/18) in [AACTools/voicegarden-lexicons](https://github.com/AACTools/voicegarden-lexicons)
+2. ❗ Opened issue [#218](https://github.com/AACTools/rust-tts-wrapper/issues/218) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+3. 🎉 Merged PR [#20](https://github.com/openassistive/VoiceGarden-SPD/pull/20) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
+4. 💪 Opened PR [#20](https://github.com/openassistive/VoiceGarden-SPD/pull/20) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
+5. 🚀 Published release [v1.21.9](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.21.9) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
 <!--END_SECTION:activity-->
