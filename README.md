@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#18](https://github.com/AACTools/voicegarden-lexicons/issues/18) in [AACTools/voicegarden-lexicons](https://github.com/AACTools/voicegarden-lexicons)
-2. ❗ Opened issue [#218](https://github.com/AACTools/rust-tts-wrapper/issues/218) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-3. 🎉 Merged PR [#20](https://github.com/openassistive/VoiceGarden-SPD/pull/20) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
-4. 💪 Opened PR [#20](https://github.com/openassistive/VoiceGarden-SPD/pull/20) in [openassistive/VoiceGarden-SPD](https://github.com/openassistive/VoiceGarden-SPD)
-5. 🚀 Published release [v1.21.9](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.21.9) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+1. 🎉 Merged PR [#222](https://github.com/AACTools/rust-tts-wrapper/pull/222) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+2. 🔒 Closed issue [#221](https://github.com/AACTools/rust-tts-wrapper/issues/221) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+3. 🔒 Closed issue [#220](https://github.com/AACTools/rust-tts-wrapper/issues/220) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+4. 💪 Opened PR [#222](https://github.com/AACTools/rust-tts-wrapper/pull/222) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+5. 💪 Opened PR [#35](https://github.com/openassistive/VoiceGarden-SAPI/pull/35) in [openassistive/VoiceGarden-SAPI](https://github.com/openassistive/VoiceGarden-SAPI)
 <!--END_SECTION:activity-->
