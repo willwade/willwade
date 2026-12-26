@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#229](https://github.com/AACTools/rust-tts-wrapper/issues/229#issuecomment-8080971259) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-2. 🔒 Closed issue [#229](https://github.com/AACTools/rust-tts-wrapper/issues/229) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-3. 🗣 Commented on [#228](https://github.com/AACTools/rust-tts-wrapper/issues/228#issuecomment-8080970555) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-4. 🔒 Closed issue [#228](https://github.com/AACTools/rust-tts-wrapper/issues/228) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-5. 🗣 Commented on [#227](https://github.com/AACTools/rust-tts-wrapper/issues/227#issuecomment-8080969947) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+1. 🚀 Published release [v1.22.2](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.22.2) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+2. 🗣 Commented on [#229](https://github.com/AACTools/rust-tts-wrapper/issues/229#issuecomment-8080971259) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+3. 🔒 Closed issue [#229](https://github.com/AACTools/rust-tts-wrapper/issues/229) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+4. 🗣 Commented on [#228](https://github.com/AACTools/rust-tts-wrapper/issues/228#issuecomment-8080970555) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+5. 🔒 Closed issue [#228](https://github.com/AACTools/rust-tts-wrapper/issues/228) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
 <!--END_SECTION:activity-->
