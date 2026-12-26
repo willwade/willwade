@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#20](https://github.com/AACTools/sherpa-onnx-tts-models/pull/20) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
-2. 💪 Opened PR [#20](https://github.com/AACTools/sherpa-onnx-tts-models/pull/20) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
-3. ❗ Opened issue [#233](https://github.com/AACTools/rust-tts-wrapper/issues/233) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-4. 🎉 Merged PR [#35](https://github.com/openassistive/VoiceGarden-SAPI/pull/35) in [openassistive/VoiceGarden-SAPI](https://github.com/openassistive/VoiceGarden-SAPI)
-5. ❗ Opened issue [#232](https://github.com/AACTools/rust-tts-wrapper/issues/232) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+1. 🎉 Merged PR [#21](https://github.com/AACTools/sherpa-onnx-tts-models/pull/21) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
+2. 💪 Opened PR [#21](https://github.com/AACTools/sherpa-onnx-tts-models/pull/21) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
+3. 🎉 Merged PR [#20](https://github.com/AACTools/sherpa-onnx-tts-models/pull/20) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
+4. 💪 Opened PR [#20](https://github.com/AACTools/sherpa-onnx-tts-models/pull/20) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
+5. ❗ Opened issue [#233](https://github.com/AACTools/rust-tts-wrapper/issues/233) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
 <!--END_SECTION:activity-->
