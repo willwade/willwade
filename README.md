@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#40](https://github.com/openassistive/VoiceGarden-SAPI/pull/40) in [openassistive/VoiceGarden-SAPI](https://github.com/openassistive/VoiceGarden-SAPI)
-2. 🎉 Merged PR [#39](https://github.com/openassistive/VoiceGarden-SAPI/pull/39) in [openassistive/VoiceGarden-SAPI](https://github.com/openassistive/VoiceGarden-SAPI)
-3. 💪 Opened PR [#39](https://github.com/openassistive/VoiceGarden-SAPI/pull/39) in [openassistive/VoiceGarden-SAPI](https://github.com/openassistive/VoiceGarden-SAPI)
-4. 🎉 Merged PR [#38](https://github.com/openassistive/VoiceGarden-SAPI/pull/38) in [openassistive/VoiceGarden-SAPI](https://github.com/openassistive/VoiceGarden-SAPI)
-5. 💪 Opened PR [#38](https://github.com/openassistive/VoiceGarden-SAPI/pull/38) in [openassistive/VoiceGarden-SAPI](https://github.com/openassistive/VoiceGarden-SAPI)
+1. ❗ Opened issue [#235](https://github.com/AACTools/rust-tts-wrapper/issues/235) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+2. 💪 Opened PR [#40](https://github.com/openassistive/VoiceGarden-SAPI/pull/40) in [openassistive/VoiceGarden-SAPI](https://github.com/openassistive/VoiceGarden-SAPI)
+3. 🎉 Merged PR [#39](https://github.com/openassistive/VoiceGarden-SAPI/pull/39) in [openassistive/VoiceGarden-SAPI](https://github.com/openassistive/VoiceGarden-SAPI)
+4. 💪 Opened PR [#39](https://github.com/openassistive/VoiceGarden-SAPI/pull/39) in [openassistive/VoiceGarden-SAPI](https://github.com/openassistive/VoiceGarden-SAPI)
+5. 🎉 Merged PR [#38](https://github.com/openassistive/VoiceGarden-SAPI/pull/38) in [openassistive/VoiceGarden-SAPI](https://github.com/openassistive/VoiceGarden-SAPI)
 <!--END_SECTION:activity-->
