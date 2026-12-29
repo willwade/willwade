@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#44](https://github.com/openassistive/VoiceGarden-SAPI/pull/44) in [openassistive/VoiceGarden-SAPI](https://github.com/openassistive/VoiceGarden-SAPI)
-2. ❗ Opened issue [#239](https://github.com/AACTools/rust-tts-wrapper/issues/239) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-3. ❗ Opened issue [#238](https://github.com/AACTools/rust-tts-wrapper/issues/238) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-4. 🚀 Published release [VoiceGarden macOS 1.0.7](https://github.com/openassistive/VoiceGarden-AVSynth/releases/tag/v1.0.7) in [openassistive/VoiceGarden-AVSynth](https://github.com/openassistive/VoiceGarden-AVSynth)
-5. 🚀 Published release [VoiceGarden macOS 1.0.6](https://github.com/openassistive/VoiceGarden-AVSynth/releases/tag/v1.0.6) in [openassistive/VoiceGarden-AVSynth](https://github.com/openassistive/VoiceGarden-AVSynth)
+1. 🗣 Commented on [#239](https://github.com/AACTools/rust-tts-wrapper/issues/239#issuecomment-8191209287) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+2. 💪 Opened PR [#44](https://github.com/openassistive/VoiceGarden-SAPI/pull/44) in [openassistive/VoiceGarden-SAPI](https://github.com/openassistive/VoiceGarden-SAPI)
+3. ❗ Opened issue [#239](https://github.com/AACTools/rust-tts-wrapper/issues/239) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+4. ❗ Opened issue [#238](https://github.com/AACTools/rust-tts-wrapper/issues/238) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+5. 🚀 Published release [VoiceGarden macOS 1.0.7](https://github.com/openassistive/VoiceGarden-AVSynth/releases/tag/v1.0.7) in [openassistive/VoiceGarden-AVSynth](https://github.com/openassistive/VoiceGarden-AVSynth)
 <!--END_SECTION:activity-->
