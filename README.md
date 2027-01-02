@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#245](https://github.com/AACTools/rust-tts-wrapper/pull/245) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-2. ❗ Opened issue [#49](https://github.com/Ampixa/sanoTTS/issues/49) in [Ampixa/sanoTTS](https://github.com/Ampixa/sanoTTS)
-3. ❗ Opened issue [#48](https://github.com/Ampixa/sanoTTS/issues/48) in [Ampixa/sanoTTS](https://github.com/Ampixa/sanoTTS)
-4. 💪 Opened PR [#245](https://github.com/AACTools/rust-tts-wrapper/pull/245) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-5. ❗ Opened issue [#66](https://github.com/AACTools/WorldAlphabets/issues/66) in [AACTools/WorldAlphabets](https://github.com/AACTools/WorldAlphabets)
+1. 💪 Opened PR [#246](https://github.com/AACTools/rust-tts-wrapper/pull/246) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+2. 🎉 Merged PR [#245](https://github.com/AACTools/rust-tts-wrapper/pull/245) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+3. ❗ Opened issue [#49](https://github.com/Ampixa/sanoTTS/issues/49) in [Ampixa/sanoTTS](https://github.com/Ampixa/sanoTTS)
+4. ❗ Opened issue [#48](https://github.com/Ampixa/sanoTTS/issues/48) in [Ampixa/sanoTTS](https://github.com/Ampixa/sanoTTS)
+5. 💪 Opened PR [#245](https://github.com/AACTools/rust-tts-wrapper/pull/245) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
 <!--END_SECTION:activity-->
