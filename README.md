@@ -46,9 +46,9 @@
 </p>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#23](https://github.com/AACTools/sherpa-onnx-tts-models/pull/23) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
-2. 🔒 Closed issue [#22](https://github.com/AACTools/sherpa-onnx-tts-models/issues/22) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
-3. 💪 Opened PR [#23](https://github.com/AACTools/sherpa-onnx-tts-models/pull/23) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
-4. 🚀 Published release [v1.24.0](https://github.com/AACTools/rust-tts-wrapper/releases/tag/v1.24.0) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
-5. 🎉 Merged PR [#246](https://github.com/AACTools/rust-tts-wrapper/pull/246) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+1. 🎉 Merged PR [#247](https://github.com/AACTools/rust-tts-wrapper/pull/247) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+2. 💪 Opened PR [#247](https://github.com/AACTools/rust-tts-wrapper/pull/247) in [AACTools/rust-tts-wrapper](https://github.com/AACTools/rust-tts-wrapper)
+3. 🗣 Commented on [#377](https://github.com/igorsyrbu/openboard/issues/377#issuecomment-8308166681) in [igorsyrbu/openboard](https://github.com/igorsyrbu/openboard)
+4. 🎉 Merged PR [#23](https://github.com/AACTools/sherpa-onnx-tts-models/pull/23) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
+5. 🔒 Closed issue [#22](https://github.com/AACTools/sherpa-onnx-tts-models/issues/22) in [AACTools/sherpa-onnx-tts-models](https://github.com/AACTools/sherpa-onnx-tts-models)
 <!--END_SECTION:activity-->
